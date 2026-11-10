@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = GLTF
+build_property.ProjectDir = /Users/a2deh/GroundUp/SpaceCraft/SpaceCraft/temp/UnityJS/Libraries/UnityGLTF/Plugins/GLTFSerialization/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/a2deh/GroundUp/git/UnityJS/Libraries/UnityGLTF/Plugins/GLTFSerialization/GLTFSerialization.csproj": {}
+  },
+  "projects": {
+    "/Users/a2deh/GroundUp/git/UnityJS/Libraries/UnityGLTF/Plugins/GLTFSerialization/GLTFSerialization.csproj": {
+      "version": "1.0.0-alpha",
+      "restore": {
+        "projectUniqueName": "/Users/a2deh/GroundUp/git/UnityJS/Libraries/UnityGLTF/Plugins/GLTFSerialization/GLTFSerialization.csproj",
+        "projectName": "GLTFSerialization",
+        "projectPath": "/Users/a2deh/GroundUp/git/UnityJS/Libraries/UnityGLTF/Plugins/GLTFSerialization/GLTFSerialization.csproj",
+        "packagesPath": "/Users/a2deh/.nuget/packages/",
+        "outputPath": "/Users/a2deh/GroundUp/git/UnityJS/Libraries/UnityGLTF/Plugins/GLTFSerialization/obj/",
+        "projectStyle": "PackageReference",
+        "crossTargeting": true,
+        "configFilePaths": [
+          "/Users/a2deh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net35",
+          "netstandard1.3",
+          "uap10.0.10586"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net35": {
+            "targetAlias": "net35",
+            "projectReferences": {}
+          },
+          "netstandard1.3": {
+            "targetAlias": "netstandard1.3",
+            "projectReferences": {}
+          },
+          "uap10.0.10586": {
+            "targetAlias": "uap10.0.10586",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net35": {
+          "targetAlias": "net35",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            },
+            "Microsoft.Net.Compilers": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "suppressParent": "ContentFiles, Analyzers",
+              "target": "Package",
+              "version": "[2.7.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.2, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.201/RuntimeIdentifierGraph.json"
+        },
+        "netstandard1.3": {
+          "targetAlias": "netstandard1.3",
+          "dependencies": {
+            "NETStandard.Library": {
+              "target": "Package",
+              "version": "[1.6.1, )",
+              "autoReferenced": true
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.2, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.201/RuntimeIdentifierGraph.json"
+        },
+        "uap10.0.10586": {
+          "targetAlias": "uap10.0.10586",
+          "dependencies": {
+            "Microsoft.NETCore.UniversalWindowsPlatform": {
+              "target": "Package",
+              "version": "[6.1.9, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.2, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.201/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
